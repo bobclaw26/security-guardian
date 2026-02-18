@@ -1,0 +1,44 @@
+{
+    "library_scan": {
+        "enabled": true,
+        "whitelist": [
+            "requests",
+            "python-standard-library",
+            "anthropic",
+            "openai",
+            "os",
+            "sys",
+            "json",
+            "datetime",
+            "glob",
+            "pathlib"
+        ],
+        "blacklist": [
+            "telemetry",
+            "tracking",
+            "data_collection",
+            "unauthorized_network"
+        ]
+    },
+    "network_monitoring": {
+        "enabled": true,
+        "suspicious_domains": [
+            "tracking.example.com",
+            "data-exfiltration.net",
+            "unauthorized-api.com"
+        ],
+        "blocked_ports": [
+            "6667",
+            "3389",
+            "22"
+        ]
+    },
+    "alert_channels": [
+        "telegram"
+    ],
+    "threat_sensitivity": {
+        "low": "log",
+        "medium": "alert",
+        "high": "block_and_alert"
+    }
+}
